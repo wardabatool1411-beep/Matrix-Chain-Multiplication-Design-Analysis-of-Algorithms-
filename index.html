@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MCM Visualizer</title>
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2025.11.2/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.11.2/core.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+<aside class="sidebar">
+<h2 class="app-title">MCM Visualizer</h2>
+    <label class="dim-label">Dimensions</label>
+
+    <input id="inputDims" value="10,30,5,60">
+    <button id="startBtn">Start</button>
+</aside>
+
+<main class="main-content">
+
+<div class="top-bar">
+    <span id="statusLabel">Optimal Solution</span>
+    <div id="finalResult"></div>
+</div>
+
+<div class="grid-layout">
+
+<div class="matrix-section">
+    <h3>Cost Matrix (m)</h3>
+    <table id="mcmTable"></table>
+</div>
+
+<div class="matrix-section">
+    <h3>Split Matrix (s)</h3>
+    <table id="sTable"></table>
+</div>
+
+<div class="analysis-section">
+    <h3>Step Analysis</h3>
+    <div id="calculationSteps"></div>
+</div>
+
+</div>
+</main>
+</div>
+
+<script type="py" src="script.py"></script>
+</body>
+</html>
